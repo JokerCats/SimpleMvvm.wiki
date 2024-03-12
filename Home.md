@@ -34,9 +34,12 @@ Welcome to the SimpleMvvm wiki!
 
 ## 二、项目规划
 
-记录项目的 roadmap 和发布计划。
+记录项目的 roadmap 和发布计划。    
+1.网络框架支持Rxjava   
+2.数据库接入   
+3.后台服务
 
-待完善...
+
 
 ## 三、常见问题解答
 
