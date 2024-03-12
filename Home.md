@@ -33,7 +33,7 @@ Welcome to the SimpleMvvm wiki!
 待完善...
 
 ## 二、项目规划
-[Svvm iterative development plan](https://github.com/users/SiXuManYan/projects/1)
+**[SimpleMvvm Project iterative development plan](https://github.com/users/SiXuManYan/projects/1)**
 
 
 
